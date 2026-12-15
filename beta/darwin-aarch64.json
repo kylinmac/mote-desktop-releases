@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0-beta.3",
-  "notes": "Mote Desktop 0.1.0-beta.3 · 修复停止对话、模型刷新同步、全局 MCP 开关与 Alchemy Prompt 即时刷新；新增切引擎交接历史、每日用量统计与原生系统通知。",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSlRtd05jUWpUSFVKbnZjN2h3R0dEbXVKU3cvYWlMUU9sL3AzL2hTV204dmRPK0IySlBKa1FSTTNvQ1FTZTJpTlVDdHVtaVRnU0h5MTNQSXVXUFJOdjd6WDlneWdCdGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk5Njk1CWZpbGU6TW90ZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAtYmV0YS4zCk81Mjh0MklEU0ZwQXhzYnJ5Q0t1QWdjTjFnaEpSQlVNeCtIMyswN3lSMlhxRU1xb0Nma1U2TEI1YWQvZVB5RWlwL2ZTc3R2TFhTb1V2Y3lxQzZIeUNnPT0K",
-  "url": "https://github.com/kylinmac/mote-desktop-releases/releases/download/v0.1.0-beta.3/Mote-0.1.0-beta.3-darwin-aarch64.app.tar.gz"
+  "version": "0.1.0-beta.4",
+  "notes": "Mote 0.1.0-beta.4:\n- Modular XML context assembly with per-section Auto/Always/Off policies, Pure Persona Mode, live XML preview, KV-cache-preserving mode updates, and Temp session guardrails\n- Compact sidebar-footer update icon and interruptible update restart\n- macOS drag-to-System-Settings permission guide for Computer Use and SnapShots",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSlRtd05jUWpUSGJHSStCRzViMVJBRXlrMDZIeUxtRTJ6dWdJNVhNdmhtQWdHUFErQkEwRXo2MFhRdU8wQjFJTWpYTFZmR2M2ZHlDak0raXcxMlVyNyt6TnpmNjI1c2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM0NDExCWZpbGU6TW90ZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAtYmV0YS40CmJRYW54b2FaTDE1SG50QnVKV0RTQXA0dElOSUcydFA1Ri84NWhiNUhTeGx3bW52N1I2eHlzeCtiY1ZvanAzaEhqNW5YeDAycFZ4dGptMUtxdjRmWUJ3PT0K",
+  "url": "https://github.com/kylinmac/mote-desktop-releases/releases/download/v0.1.0-beta.4/Mote-0.1.0-beta.4-darwin-aarch64.app.tar.gz"
 }
