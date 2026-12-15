@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0-beta.2",
-  "notes": "Mote Desktop · 支持签名更新，Loop 自动跟随模型，精简对话和定时任务。",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSlRtd05jUWpUSFNqYTE4TU1aSzBkcUYybk1jcFBRajNsVURGSFVWdER3emFoK3kvM1d4YXd0NlZpa09saGhjKzdaUTJsV0hkalFMZEoyeVdScHJQc21IUzIybE1xNlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQxMDA0CWZpbGU6TW90ZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAtYmV0YS4yCitVejhtdUNCRFVTMU1MdERZWElvWFVqM24vemhVUExEbXlJdk1xMzB5Rk8vTkFYYmFhMmVMU0o5Q3lyNDVjSm40QUdxWGJIa2RKdmtrelhIdi9yVUJnPT0K",
-  "url": "https://github.com/kylinmac/mote-desktop-releases/releases/download/v0.1.0-beta.2/Mote-0.1.0-beta.2-darwin-aarch64.app.tar.gz"
+  "version": "0.1.0-beta.3",
+  "notes": "Mote Desktop 0.1.0-beta.3 · 修复停止对话、模型刷新同步、全局 MCP 开关与 Alchemy Prompt 即时刷新；新增切引擎交接历史、每日用量统计与原生系统通知。",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSlRtd05jUWpUSFVKbnZjN2h3R0dEbXVKU3cvYWlMUU9sL3AzL2hTV204dmRPK0IySlBKa1FSTTNvQ1FTZTJpTlVDdHVtaVRnU0h5MTNQSXVXUFJOdjd6WDlneWdCdGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk5Njk1CWZpbGU6TW90ZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAtYmV0YS4zCk81Mjh0MklEU0ZwQXhzYnJ5Q0t1QWdjTjFnaEpSQlVNeCtIMyswN3lSMlhxRU1xb0Nma1U2TEI1YWQvZVB5RWlwL2ZTc3R2TFhTb1V2Y3lxQzZIeUNnPT0K",
+  "url": "https://github.com/kylinmac/mote-desktop-releases/releases/download/v0.1.0-beta.3/Mote-0.1.0-beta.3-darwin-aarch64.app.tar.gz"
 }
