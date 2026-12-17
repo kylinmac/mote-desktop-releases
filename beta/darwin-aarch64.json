@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0-beta.7",
-  "notes": "Mote 0.1.0-beta.7:\n- Fix ChatGPT / OpenAI SIWC OAuth invalid_grant by sending resource=https://api.openai.com/v1 on authorize, code exchange, and refresh, and using RFC 8252 http://127.0.0.1:<port>/auth/callback with ephemeral port fallback",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSlRtd05jUWpUSGNOZ2FLMUxhSndyazFIbjNuRWNKUSsrQkhpb0hjMWNRV3AvQitVYjcwWjJSdk9SVlBJWjNUZlEzSDJTeHVjRXNsKzNlNzlMVW1zZjhCVlFUTzZNS3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk2OTQ4CWZpbGU6TW90ZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAtYmV0YS43CkVaU0hFTW1iNGFWQUlKVWRWREpudERvNmJYQlZhbXl3V1ZjMTMrRFFoMUlCd1lXdkZGSlYrUElmRlZ1a0lqM1dJSDNkenhlTWtOcEswZHNkbThDbkJnPT0K",
-  "url": "https://github.com/kylinmac/mote-desktop-releases/releases/download/v0.1.0-beta.7/Mote-0.1.0-beta.7-darwin-aarch64.app.tar.gz"
+  "version": "0.1.0-beta.8",
+  "notes": "Mote 0.1.0-beta.8",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSlRtd05jUWpUSFdGNERoWEhDenM0TWJ3UzRGeDROWkxadEY0Rm91am5ZOVdTZTh6TklqWjQ2b0tMUHphMXVCMGJCVzJIczhkTkI3Qm01SWNQY2V2aThEZGI1MEZHNkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA5MTM2CWZpbGU6TW90ZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAtYmV0YS44CnhQenhiOVIzeHhqOVdyMk9pSC83L0lvQ0lvajB6UVZJM3RBNUZDZUxHaXY5dUt0T1RqRVltREY4eklaMmZpaldyeUdBWTJHSHRwOVB0OSt2djNqVUFBPT0K",
+  "url": "https://github.com/kylinmac/mote-desktop-releases/releases/download/v0.1.0-beta.8/Mote-0.1.0-beta.8-darwin-aarch64.app.tar.gz"
 }
