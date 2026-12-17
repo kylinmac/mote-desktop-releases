@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0-beta.6",
-  "notes": "Mote 0.1.0-beta.6:\n- Fix ChatGPT / OpenAI & OpenRouter OAuth login flow retention across errors, proxy support on token exchange/refresh, automatic browser open & loopback completion, Cancel/Restart port cleanup, and SIWC client_id handling\n- Add in-place red two-step delete confirmation for System Prompt templates, project/model rules, append prompts, and Prompt Inspector",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSlRtd05jUWpUSGRXWk5TSHZyMW41Z2ZaNlhCbVo3U3NaOE1FZTBML0g4MDhGcDJlVGYzQmRsbHFTZVRvcDFEbE9DMkNVYnRLbW9qVTY2NUZsRFprV2w4TGRyZHRaS2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk1NDg0CWZpbGU6TW90ZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAtYmV0YS42CjJNekw4N0wzUG01OXp2NEFoNVRLU0xhaFkzb3hZY0pnWkltTkRXTG9lMTJKWUIyd3F4dHAyL1ZlakFoT050MUgxNzNnOGZQQ3EyQ1lWbVZUQzlLMEFBPT0K",
-  "url": "https://github.com/kylinmac/mote-desktop-releases/releases/download/v0.1.0-beta.6/Mote-0.1.0-beta.6-darwin-aarch64.app.tar.gz"
+  "version": "0.1.0-beta.7",
+  "notes": "Mote 0.1.0-beta.7:\n- Fix ChatGPT / OpenAI SIWC OAuth invalid_grant by sending resource=https://api.openai.com/v1 on authorize, code exchange, and refresh, and using RFC 8252 http://127.0.0.1:<port>/auth/callback with ephemeral port fallback",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSlRtd05jUWpUSGNOZ2FLMUxhSndyazFIbjNuRWNKUSsrQkhpb0hjMWNRV3AvQitVYjcwWjJSdk9SVlBJWjNUZlEzSDJTeHVjRXNsKzNlNzlMVW1zZjhCVlFUTzZNS3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk2OTQ4CWZpbGU6TW90ZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAtYmV0YS43CkVaU0hFTW1iNGFWQUlKVWRWREpudERvNmJYQlZhbXl3V1ZjMTMrRFFoMUlCd1lXdkZGSlYrUElmRlZ1a0lqM1dJSDNkenhlTWtOcEswZHNkbThDbkJnPT0K",
+  "url": "https://github.com/kylinmac/mote-desktop-releases/releases/download/v0.1.0-beta.7/Mote-0.1.0-beta.7-darwin-aarch64.app.tar.gz"
 }
